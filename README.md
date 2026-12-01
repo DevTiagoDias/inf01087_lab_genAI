@@ -1,5 +1,5 @@
 # GEMINI
-01/12/2026 /Paga /https://share.gemini.google/WDMm8p76F9NG
+01/12/2026 /Paga /https://share.gemini.google/bQdC38fiCJtv
 # Parte 2
 ## Como as respostas se diferem
 A primeira resposta gerada foi feita com mais amplitude como não foi especificado de que assunto era o requerido a IA gerou duas repostas para problemas do milenio diferentes tendo em vista que o alvo deveria ser a Hipótese de Riemann, 
