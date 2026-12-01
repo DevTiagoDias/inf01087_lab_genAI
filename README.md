@@ -208,23 +208,44 @@ if __name__ == "__main__":
 É um jogo de Blackjack (21) no terminal. O objetivo: chegar o mais perto de 21 possível sem passar, e ganhar do dealer.
 
 As peças
+
 Card: uma carta (valor + naipe). J, Q e K valem 10, o Ás vale 11, as outras valem o número delas.
+
 Deck: o baralho de 52 cartas, embaralhado. Tira uma carta por vez e se reembaralha quando está acabando.
+
 Hand: a mão de alguém. Soma os pontos e, se passar de 21, o Ás passa a valer 1 em vez de 11. Também sabe dizer se é Blackjack (21 com 2 cartas) ou se estourou.
+
 Como uma rodada funciona
+
 Você aposta (as fichas já saem do seu saldo).
+
 Você e o dealer recebem 2 cartas. Uma do dealer fica escondida.
+
 Se alguém já tem Blackjack, a rodada acaba na hora. Blackjack seu paga 1,5x a aposta.
+
+
 Sua vez, você escolhe:
+
 H: pedir mais uma carta
+
 S: parar
+
 D: dobrar a aposta, receber só mais uma carta e parar
+
 Vez do dealer: ele compra cartas até ter pelo menos 17.
+
 Resultado:
+
 Dealer estourou ou você tem mais pontos: você ganha
+
 Você tem menos: você perde
+
 Igual: empate, aposta devolvida
+
 O resto
+
 Você começa com 1000 fichas.
+
 Se zerar, o jogo oferece reiniciar.
+
 Digitar q na aposta ou apertar Ctrl+C encerra o jogo e mostra o saldo final.
