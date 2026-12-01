@@ -1,1 +1,3 @@
-# inf01087_lab_genAI
+# GEMINI
+
+##01/12/2026
