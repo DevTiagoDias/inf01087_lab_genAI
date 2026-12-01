@@ -249,3 +249,6 @@ Você começa com 1000 fichas.
 Se zerar, o jogo oferece reiniciar.
 
 Digitar q na aposta ou apertar Ctrl+C encerra o jogo e mostra o saldo final.
+
+### Análise critíca
+A logica foi feita de modo simples mas bem estruturado , criado sem tela propria feito para rodar em um terminal , embora bem estruturado foi feito um código simples
